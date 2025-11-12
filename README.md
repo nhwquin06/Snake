@@ -1,15 +1,15 @@
-# Snake
-Simple snake game project
-
-#include <iostream>
-using namespace std;
+#define MINX 2
+#define MINY 2
+#define MAXX 35
+#define MAXY 20
 
 void VeKhung() {
-    for (int i = 0; i < 20; i++) cout << "#";
-    cout << endl;
-}
-
-int main() {
-    VeKhung();
-    return 0;
+    for (int i = MINX; i <= MAXX; i++) {
+        for (int j = MINY; j <= MAXY; j++) {
+            if (i == MINX || i == MAXX || j == MINY || j == MAXY) {
+                cout << "*";
+            }
+        }
+        cout << endl;
+    }
 }
